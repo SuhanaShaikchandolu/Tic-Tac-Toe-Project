@@ -1,0 +1,237 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: #0e0e68;
+    text-align: center;
+}
+h1{
+    font-size:3rem;
+    padding-top:30px ;
+    color:rgb(59, 252, 48);
+    text-shadow:0px 0px 7px #f0f0f0;
+}
+.container{
+    height:70vmin;
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    align-items: center;
+}
+.main-but{
+    width:60vmin;
+    height:60vmin;
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    align-items: center;
+    gap:1.5vmin;
+}
+.box{
+    width:18vmin ;
+    height: 18vmin;
+    border-radius: 10px;
+    background-color: #e2e8f0;
+    border:none;
+    color: #1C6EA4;
+    font-size: 80px;
+    box-shadow: 0px 0px 7px 1px #1C6EA4;
+}
+
+#reset-but{
+    width:200px;
+    padding:1rem;
+    background: black;
+    border:2px solid #33A1E0;
+    font-size: 1.25rem;
+    border-radius: 1.6rem;
+    color:#f0f0f0;
+    transition: transform 0.3s linear;
+}
+#reset-but:hover{
+    background-color: #33A1E0;
+    border:2px solid rgb(240,240,240);
+    box-shadow:0px 0px 10px 2px #234dc2;
+    border-radius:2.5rem;
+    cursor: pointer;
+    transform: translate(10px);
+}
+#new-game{
+    padding:1rem;
+    font-size: 1.25rem;
+    background:#234dc2 ;
+    border-radius: 1.6rem;
+    color:#FFF9AF;
+    border:none;
+    /* #0BA6DF */
+}
+#new-game:hover{
+    background: black;
+    border:2px solid #234dc2;
+    border-radius: 2.5rem;
+    box-shadow:0px 0px 10px 2px #234dc2;
+    transform: scale(2);
+    cursor: pointer;
+}
+#msg{
+    padding-bottom: 40px;
+    color: #FFF9AF;
+    text-shadow:0px 0px 10px #f0f0f0;
+    font-size: 6vmin;
+}
+.msg-container{
+    height:100vmin;
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+    flex-direction: column;
+    gap:4rem;
+}
+.hide{
+    display: none;
+}
+
+/* Responsive Design */
+
+/* Base Fix for Grid */
+.main-but {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+    grid-template-rows: repeat(3, 1fr);   /* 3 equal rows */
+    width: 90vmin;   /* stays square */
+    height: 90vmin;
+    gap: 1.5vmin;
+}
+
+.box {
+    width: 100%;    /* each box fills grid cell */
+    height: 100%;
+    font-size: 8vmin;
+}
+
+/* Extra Small Devices (phones < 480px) */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 2rem;
+        padding-top: 15px;
+    }
+    .main-but {
+        width: 90vmin;
+        height: 90vmin;
+        gap: 2vmin;
+    }
+    .box {
+        
+        font-size: 9vmin;
+    }
+    #msg {
+        font-size: 5vmin;
+    }
+    #reset-but{
+        width: 150px;
+        font-size: 1rem;
+        margin-top: 120px;
+
+    }
+    #new-game {
+        width: 150px;
+        font-size: 1rem;
+        margin-top: 15px;
+    }
+    
+}
+
+/* Small Devices (481px–768px) */
+@media (min-width: 481px) and (max-width: 768px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+    .main-but {
+        width: 75vmin;
+        height: 75vmin;
+    }
+    .box {
+        width: 23vmin;
+        height: 23vmin;
+        font-size: 9.5vmin;
+    }
+    #msg {
+        font-size: 5.5vmin;
+    }
+    #reset-but{
+        width: 150px;
+        font-size: 1rem;
+        margin-top: 50px;
+    }
+    #new-game {
+        width: 200px;
+        font-size: 2rem;
+        margin-top: 15px;
+    }
+    
+}
+
+/* Medium Devices (769px–1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+    h1 {
+        font-size: 3rem;
+    }
+    .main-but {
+        width: 75vmin;
+        height: 75vmin;
+    }
+    .box {
+        width: 23vmin;
+        height: 23vmin;
+        font-size: 10.5vmin;
+    }
+    #msg {
+        font-size: 6vmin;
+        padding-top: 20px;
+    }
+    #reset-but{
+        width: 150px;
+        font-size: 1rem;
+        margin-top: 50px;
+    }
+    #new-game {
+        width: 250px;
+        font-size: 2rem;
+        margin-top: 15px;
+    }
+}
+
+/* Large Devices (1025px–1440px) */
+@media (min-width: 1025px) and (max-width: 1440px) {
+    h1 {
+        font-size: 3.5rem;
+    }
+    .main-but {
+        width: 65vmin;
+        height: 65vmin;
+    }
+    .box {
+        font-size: 12vmin;
+    }
+    #new-game {
+        width: 300px;
+        font-size: 2.5rem;
+        margin-top: 15px;
+    }
+}
+
+/* Extra Large Devices (1441px and up) */
+@media (min-width: 1441px) {
+    h1 {
+        font-size: 4rem;
+    }
+    .main-but {
+        width: 60vmin;
+        height: 60vmin;
+    }
+    .box {
+        font-size: 15vmin;
+    }
+}
